@@ -1,0 +1,33 @@
+[theme]
+base = "dark"
+primaryColor = "#FFCD75"
+backgroundColor = "#1A1C2C"
+secondaryBackgroundColor = "#262B44"
+textColor = "#F4F4F4"
+borderColor = "#41A6F6"
+baseRadius = "none"
+buttonRadius = "none"
+showWidgetBorder = true
+font = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&display=swap"
+headingFont = "Press Start 2P:https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+dataframeHeaderBackgroundColor = "#141021"
+dataframeHeaderTextColor = "#FFCD75"
+dataframeBorderColor = "#3B4268"
+greenColor = "#38B764"
+greenTextColor = "#38B764"
+greenBackgroundColor = "#14301F"
+redColor = "#EF7D57"
+redTextColor = "#EF7D57"
+redBackgroundColor = "#3A1E1A"
+yellowColor = "#FFCD75"
+yellowTextColor = "#FFCD75"
+yellowBackgroundColor = "#3A321C"
+blueColor = "#41A6F6"
+blueTextColor = "#41A6F6"
+blueBackgroundColor = "#16304A"
+chartCategoricalColors = ["#FFCD75", "#41A6F6", "#38B764", "#EF7D57"]
+
+[theme.sidebar]
+backgroundColor = "#141021"
+secondaryBackgroundColor = "#262B44"
